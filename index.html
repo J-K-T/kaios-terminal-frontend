@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#05070a">
+  <title>Terminal Console</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="frame">
+    <header id="topbar">
+      <div class="title">TERMINAL://CONSOLE</div>
+      <div id="net">OFFLINE</div>
+    </header>
+
+    <main id="screen" aria-live="polite">
+      <pre id="log"></pre>
+    </main>
+
+    <nav id="softkeys">
+      <div class="sk" id="sk-left">CONNECT</div>
+      <div class="sk" id="sk-center">MENU</div>
+      <div class="sk" id="sk-right">CLEAR</div>
+    </nav>
+
+    <section id="menu" class="hidden" role="dialog" aria-hidden="true">
+      <div class="menu-title">MENU</div>
+      <ul>
+        <li tabindex="0" data-action="brief">BRIEF</li>
+        <li tabindex="0" data-action="ping">PING</li>
+        <li tabindex="0" data-action="cmd">COMMAND</li>
+        <li tabindex="0" data-action="close">CLOSE</li>
+      </ul>
+    </section>
+
+    <section id="modal" class="hidden" role="dialog" aria-hidden="true">
+      <div class="modal-title" id="modal-title">INPUT</div>
+      <input id="modal-input" type="text" maxlength="64" />
+      <div class="modal-hint">OK: Send  |  Back: Cancel</div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
